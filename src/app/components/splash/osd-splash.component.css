@@ -1,0 +1,19 @@
+
+.left-image {
+  background-image: url('../../../assets/svg/osd-left.svg');
+  background-repeat: repeat-y;
+  color: rgba(0, 0, 0, 0);
+  background-color: rgb(28,26,27);
+  width: 10%;
+  background-size: contain;
+}
+
+.right-image {
+  background-image: url('../../../assets/svg/osd-right.svg');
+  background-repeat: repeat-y;
+  color: rgba(0, 0, 0, 0);
+  background-color: rgb(28,26,27);
+  width: 10%;
+  background-size: contain;
+}
+

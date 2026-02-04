@@ -1,0 +1,9 @@
+{
+  "/api/*": {
+    "target": "https://gtlc-dev.ca/api/gtlc-cms_dev/osd",
+    "secure": false,
+    "changeOrigin": true,
+    "pathRewrite": { "^/api": "" },
+    "logLevel": "debug"
+  }
+}
