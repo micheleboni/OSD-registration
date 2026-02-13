@@ -36,3 +36,7 @@ To get more help on the Angular CLI use `ng help` or go check out the [Angular C
 ### PRODUCTION
 
 `ng serve --proxy-config proxy.conf-prod.json --port 8080`
+
+## Copilot MCP setup
+
+For local Copilot MCP server setup in this workspace, see `.github/INSTRUCTIONS/copilot-setup.md` (Workspace MCP server section). Workspace server config is in `.vscode/mcp.json`.

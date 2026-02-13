@@ -1,4 +1,5 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, inject, OnInit } from '@angular/core';
+import { ColdFusionWebSocketService } from './services/web-socket-cf.service';
 
 @Component({
   selector: 'app-root',
@@ -7,10 +8,13 @@ import { Component, OnInit } from '@angular/core';
 })
 export class AppComponent implements OnInit {
 
+  CFWebSocketService = inject(ColdFusionWebSocketService)
+
   constructor() { }
 
   ngOnInit() {
-
+    console.log('AppComponent initialized');
+    this.CFWebSocketService.connect();
   }
 
 }

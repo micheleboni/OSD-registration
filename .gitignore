@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Angular / build output
+.angular/
+dist/
+out-tsc/
+coverage/
+tmp/
+temp/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS (macOS)
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE / Editor
+.vscode/
+.idea/
+*.iml
+
+# Environment files (local secrets/config)
+.env
+.env.*
+!.env.example
+
+# Project-specific existing ignores
+.github/
+docs/
+package-lock.json
